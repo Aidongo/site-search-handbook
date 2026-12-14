@@ -6,7 +6,7 @@
 
 ## 3 步上手
 
-1. **装入 Mira。** 复制本仓库的网址，在 Mira 的「设置 → 插件 → 添加 → 从 GitHub 装技能」粘贴网址，选择 `site-search-handbook`。也可以下载 ZIP，将解压目录下的 `skills/site-search-handbook` 整个文件夹放入工作区的 `.mirasim/skills/` 目录。
+1. **装入 Mira。** 打开 [技能目录](./skills/site-search-handbook)，复制浏览器地址栏中的完整网址（末尾为 `/tree/main/skills/site-search-handbook`），在 Mira 的「设置 → 插件 → 添加 → 从 GitHub 装技能」粘贴网址，选择 `site-search-handbook`。也可以下载 ZIP，将解压目录下的 `skills/site-search-handbook` 整个文件夹放入工作区的 `.mirasim/skills/` 目录。
 2. **开个新对话，试搜一次。** 选择能联网的助手，发送下面这段话。两个示例站的公开内容通常都可以免登录查看。
 3. **点开一条原帖核对。** 检查时间、标题和回复数，再换成自己的站点、关键词和时间范围。想比较观点，可以追问「评论里有哪些不同意见？每种观点附一条回复链接或楼号」。
 
