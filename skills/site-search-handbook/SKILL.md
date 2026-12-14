@@ -23,9 +23,13 @@ description: 在小红书、X（Twitter）、Linux DO、V2EX、NodeSeek、Hacker
 4. **按需读评论。** 如果用户在意排队、口味分歧或近期变化，展开相关评论和回复，分清笔记作者的体验与其他人的补充。只看到评论总数时，不能推断评论观点。
 5. **交付证据。** 相同店铺合并展示，分店分开。每条结论附可公开分享的原帖链接，无法提供安全直链时给出标题、日期和检索词。分别说明去重后的笔记数、读完正文的篇数和实际查看的评论范围。
 
-**可选工具 RedBookSkills**
+### 可选工具 RedBookSkills
 
-如果已经安装并获准使用，可用 `search-feeds` 搜笔记，用 `get-feed-detail` 阅读选中笔记的详情。手册本身不包含该工具。只有网页浏览能力时，按上面的步骤操作即可。
+[RedBookSkills 上游仓库](https://github.com/white0dew/XiaohongshuSkills) · [下载已核对版本 ZIP](https://github.com/white0dew/XiaohongshuSkills/archive/bef3b91bf2c43615e8e3af90df5974e8e89b3903.zip) · [查看技能说明](https://github.com/white0dew/XiaohongshuSkills/blob/bef3b91bf2c43615e8e3af90df5974e8e89b3903/SKILL.md)
+
+第三方仓库名为 `XiaohongshuSkills`，安装后技能名为 `RedBookSkills`。参见[安装与验证](README.md#redbookskills)。未安装时优先使用网页，不自动下载或启用第三方工具。
+
+已安装且获准使用时，可用 `search-feeds` 搜笔记，用 `get-feed-detail` 阅读选中笔记的详情。只使用检索功能，不调用发布或互动命令。
 
 - 先启用已安装该工具依赖的 Python 环境，再进入 RedBookSkills 目录运行下例。要看最近一周的图文，可追加 `--sort-by 最新 --note-type 图文 --publish-time 一周内`。
 - `recommended_keywords` 是下拉联想词。只统计实际返回的笔记，按笔记 ID 去重，再选取需要阅读的条目。工具返回的数量取决于当时已加载的页面。

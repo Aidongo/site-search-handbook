@@ -23,6 +23,16 @@
 
 手册提供检索步骤。网页访问、浏览器操作和登录状态由使用的工具提供。安装后新开对话即可试用。
 
+### RedBookSkills
+
+[RedBookSkills 上游仓库](https://github.com/white0dew/XiaohongshuSkills) · [下载已核对版本 ZIP](https://github.com/white0dew/XiaohongshuSkills/archive/bef3b91bf2c43615e8e3af90df5974e8e89b3903.zip) · [查看技能说明](https://github.com/white0dew/XiaohongshuSkills/blob/bef3b91bf2c43615e8e3af90df5974e8e89b3903/SKILL.md)
+
+仅用浏览器查笔记可以跳过安装。要使用搜索和详情命令，需另装这个第三方技能。仓库名为 `XiaohongshuSkills`，技能名为 `RedBookSkills`。本手册只使用只读检索功能。
+
+1. 下载 ZIP，将解压后含有 `SKILL.md`、`requirements.txt` 和 `scripts/` 的整层文件夹改名为 `RedBookSkills`，放在与 `site-search-handbook` 同级的技能目录中。不要只复制单个 Markdown 文件。
+2. 准备 Python 3.10+ 和 Google Chrome。在终端进入 `RedBookSkills` 目录，启用 Python 虚拟环境，执行 `python -m pip install -r requirements.txt`。
+3. 执行 `python scripts/cdp_publish.py search-feeds --help`，看到 `--keyword` 和 `--sort-by` 说明搜索命令可用。首次检索若提示登录，请在工具打开的浏览器里自行完成。
+
 ### 两个可复制的例子
 
 **查技术讨论**
@@ -37,7 +47,7 @@
 
 | 站点 | 从哪里开始 | 结果有哪些限制 |
 | --- | --- | --- |
-| 小红书 | 先搜笔记，筛选后逐篇核对正文，按需展开评论 | 游客搜索可能受限。分别统计找到的笔记、读过的正文和实际可见的评论。 |
+| 小红书 | 用网页或 [RedBookSkills](https://github.com/white0dew/XiaohongshuSkills) 搜笔记，筛选后逐篇核对正文，按需展开评论 | 游客搜索可能受限。分别统计找到的笔记、读过的正文和实际可见的评论。 |
 | Hacker News | 用 Algolia 查主题或评论，再读原帖评论树 | 通常免登录。按相关度和按时间排序的结果可能不同。 |
 | V2EX | 用公开接口看新帖、热帖，用 sov2ex 搜历史全文 | 公开帖通常免登录。第三方索引可能滞后，回原帖核对。 |
 | X | 登录后切换「最新」「热门」，按时间和语言筛选 | 未登录时搜索和回复可能不全，单独报告实际读到的条数。 |
